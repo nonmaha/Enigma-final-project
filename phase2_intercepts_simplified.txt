@@ -1,0 +1,38 @@
+PHASE 2: ENIGMA CRYPTANALYSIS — SYNTHETIC CLASSROOM INTERCEPTS
+================================================================
+These are instructor-generated teaching examples, NOT historical intercepts.
+Use the completed Phase 1 Enigma simulator with all rings fixed at A.
+Only letters A-Z count as message positions (0-based).
+
+CASE A — NO PLUGBOARD (CORE REQUIREMENT)
+---------------------------------------
+Intercepted ciphertext: CLLRHUOGSYSDBJNMEBPBEVSGHYBSB
+Suspected crib:          WETTERVORHERSAGE
+Known rotor order:       I-II-III (left to right)
+Unknown:                 initial three window positions
+Plugboard:               disabled
+Tasks:
+  A. Use no-self-encryption to find possible crib alignments.
+  B. First use offset 0 and search all 26^3 initial positions.
+  C. Then search every allowed crib alignment; report ALL matches.
+  D. Verify the recovered settings by decrypting the full message.
+
+CASE B — UNKNOWN PLUGBOARD (ADVANCED REQUIREMENT)
+------------------------------------------------
+Intercepted ciphertext: PBFOFEPATRCLANWUMDYLLECSCMBTU
+Suspected crib:          WETTERVORHERSAGE
+Crib offset:             0 (given)
+Known rotor order:       I-II-III (left to right)
+Candidate initial windows for this guided exercise:
+                         AAA, PRA, ZZZ
+Unknown:                 plugboard wiring (at most 10 pairs)
+Tasks:
+  A. Build a menu graph for the crib.
+  B. Choose a high-degree test letter and try each of its 26 possible partners.
+  C. For each candidate initial window, propagate reciprocal constraints.
+  D. Report remaining partial stops; do NOT claim a stop is a complete key.
+  E. Try proposed complete plugboard pair sets with CandidateChecker.
+
+IMPORTANT: A partial stop need not fix every plugboard pair and does not
+prove that the unvisited menu constraints are satisfied. Verification with
+full candidate settings is a separate step.
